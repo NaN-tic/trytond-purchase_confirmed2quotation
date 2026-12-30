@@ -5,3 +5,7 @@ msgstr "Content-Type: text/plain; charset=utf-8\n"
 msgctxt "view:purchase.purchase:"
 msgid "Quote"
 msgstr "Presupuesto"
+
+msgctxt "model:ir.model.button,string:purchase_to_quote_button"
+msgid "Quote"
+msgstr "Presupuestar"
